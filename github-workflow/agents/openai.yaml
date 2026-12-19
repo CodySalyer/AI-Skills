@@ -1,0 +1,4 @@
+interface:
+  display_name: "GitHub Workflow"
+  short_description: "Manage branches, pull requests, reviews, and CI"
+  default_prompt: "Use $github-workflow to prepare my changes on a branch and open a pull request for review."
