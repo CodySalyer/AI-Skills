@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product Management"
+  short_description: "Product strategy, discovery, and delivery using local data"
+  default_prompt: "Use $product-management to turn my local product notes into a clear, evidence-based plan."
